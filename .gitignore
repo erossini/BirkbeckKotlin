@@ -23,6 +23,8 @@ misc.xml
 deploymentTargetDropDown.xml
 render.experimental.xml
 
+.DS_Store
+
 # Keystore files
 *.jks
 *.keystore
